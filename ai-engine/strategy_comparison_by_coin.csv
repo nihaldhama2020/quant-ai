@@ -1,0 +1,6 @@
+symbol,total_trades_baseline,net_pnl_baseline,winning_trades_baseline,losing_trades_baseline,win_rate_percent_baseline,total_trades_ema20,net_pnl_ema20,winning_trades_ema20,losing_trades_ema20,win_rate_percent_ema20,pnl_improvement
+BNB/USDT,276,-634.7,62,214,22.46,199,-500.2,39,160,19.6,134.5
+BTC/USDT,287,-644.61,70,217,24.39,195,-428.24,34,161,17.44,216.37
+ETH/USDT,272,-568.75,71,201,26.1,194,-317.39,36,158,18.56,251.36
+SOL/USDT,257,-649.4,73,184,28.4,180,-547.07,35,145,19.44,102.33
+XRP/USDT,282,-769.27,73,209,25.89,206,-655.31,38,168,18.45,113.96

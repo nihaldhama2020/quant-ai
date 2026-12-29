@@ -1,0 +1,9 @@
+strategy,month,total_trades,winning_trades,losing_trades,win_rate_percent,net_pnl,profit_factor
+EMA 20 Exit,2026-09,7,3,4,42.86,-18.49,0.179
+Original Exit,2026-09,13,6,7,46.15,-17.7,0.744
+EMA 20 Exit,2026-10,389,59,330,15.17,-1200.36,0.214
+Original Exit,2026-10,523,115,408,21.99,-1329.82,0.227
+EMA 20 Exit,2026-11,290,54,236,18.62,-867.33,0.318
+Original Exit,2026-11,389,102,287,26.22,-948.78,0.361
+EMA 20 Exit,2026-12,288,66,222,22.92,-362.02,0.746
+Original Exit,2026-12,449,126,323,28.06,-970.44,0.461

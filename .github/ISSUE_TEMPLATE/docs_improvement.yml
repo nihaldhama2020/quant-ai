@@ -1,0 +1,17 @@
+name: Documentation Improvement
+description: Flag outdated, unclear, or missing documentation
+labels: ["documentation"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: Document path
+      placeholder: docs/architecture/system-overview.md
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should be improved or corrected?
+    validations:
+      required: true

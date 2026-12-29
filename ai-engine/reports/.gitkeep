@@ -1,0 +1,2 @@
+# All new backtest reports and analysis exports are written to this directory
+# to preserve historical baseline CSV files in ai-engine/.

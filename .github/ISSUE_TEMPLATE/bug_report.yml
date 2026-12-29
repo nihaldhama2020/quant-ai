@@ -1,0 +1,32 @@
+name: Bug Report
+description: Report a reproducible bug in QUANT AI
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - frontend (React/Vite)
+        - backend-java (Spring Boot)
+        - ai-engine (FastAPI/Research)
+        - documentation
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Do NOT paste secrets, tokens, or personal credentials.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
